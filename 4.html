@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الورقة البيضاء | ريال كوين</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            100: '#f5e8d1',
+                            500: '#d4a373',
+                            900: '#99582a',
+                        },
+                        secondary: {
+                            100: '#e9edc9',
+                            500: '#ccd5ae',
+                            900: '#6b705c',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .islamic-pattern {
+            background-image: url('https://static.photos/textures/1200x630/5');
+            background-size: 300px;
+            opacity: 0.1;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(212,163,115,0.8) 0%, rgba(204,213,174,0.6) 100%);
+        }
+    </style>
+</head>
+<body class="bg-primary-100 text-secondary-900">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md fixed w-full z-10 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+		    <i data-feather="coin" class="text-primary-500 h-8 w-8"></i>
+                    <img src="riyalcoin.png" alt="AI company 2" class="h-16 mx-2">
+                    <span class="ml-2 text-xl font-bold text-primary-900">ريال كوين</span>
+                </div>
+                 <div class="hidden md:flex items-center space-x-8 space-x-reverse">
+                    <a href="2.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">الرئيسية</a>
+                    <a href="6.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">عن المشروع</a>
+                    <a href="4.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium border-b-2 border-primary-500">الورقة البيضاء</a>
+                    <a href="8.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">خارطة الطريق</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button p-2">
+                        <i data-feather="menu" class="text-primary-900"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+   <div id="vanta-bg" class="hero-gradient h-[60vh] pt-40 pb-12 relative overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0 islamic-pattern"></div>
+        <div class="relative z-10 text-center max-w-3xl mx-auto">
+            <h1 class="text-5xl font-extrabold text-white mb-6">الورقة البيضاء لريال كوين</h1>
+            <p class="text-xl text-white leading-relaxed">
+                الوثيقة الرسمية التي تحدد رؤية ريال كوين، والتقنية المستخدمة، وخطة التطوير المستقبلية مواكبه لرؤية الخليج 2040.
+            </p>
+        </div>
+    </div>
+
+    <!-- Whitepaper Content -->
+    <section class="bg-white py-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+            <!-- Vision -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">الرؤية</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    تهدف ريال كوين إلى تمكين الاقتصاد الرقمي في أوروبا و آسيا وتعزيز الابتكار المالي من خلال تقديم عملة رقمية تعكس قيم الخليج وتراثها الثقافي، مع ضمان الشفافية والأمان عبر تقنية البلوكشين من سولانا.
+                </p>
+            </div>
+
+            <!-- Mission -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">الرسالة</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    توفير نظام مالي رقمي قائم على الثقة والكفاءة والابتكار، والمساهمة في مواكبة أهداف رؤية 2040 الخليجية من خلال دعم التحول الرقمي واقتصاد المعرفة.
+                </p>
+            </div>
+
+            <!-- Technology -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">التقنية</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    يعتمد المشروع على بنية بلوكشين هجينة تجمع بين الشفافية العامة والإشراف المؤسسي، ويستخدم آلية إثبات الحصة (PoS) لتحقيق الكفاءة العالية وقابلية التوسع واستهلاك طاقة منخفض.
+                </p>
+            </div>
+
+            <!-- Tokenomics -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">الاقتصاد الرمزي</h2>
+                <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                    <li>إجمالي المعروض: 1,000,000,000 ريال كوين</li>
+                    <li>التوزيع الأولي: 60٪ للطرح في السوق، 25٪ للمستثمرين الأوائل، 15٪ للفريق</li>
+                    <li>آلية انكماشية مع حرق رموز مجدول للحفاظ على القيمة على المدى الطويل</li>
+                </ul>
+            </div>
+
+            <!-- Roadmap -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">خارطة الطريق</h2>
+                <div class="space-y-6 text-lg text-gray-700">
+                    <p><strong>2025:</strong> إطلاق شبكة الاختبار لريال كوين.</p>
+                    <p><strong>2026:</strong> الدمج مع أنظمة الدفع الدولية والخليجية.</p>
+                    <p><strong>2027:</strong> التوسع الإقليمي والتبني على مستوى الخليج.</p>
+                    <p><strong>2028:</strong> الإدراج في منصات التداول العالمية والشراكة مع المؤسسات الدولية.</p>
+                </div>
+            </div>
+
+            <!-- Vision 2040 -->
+            <div>
+                <h2 class="text-3xl font-extrabold text-primary-900 mb-4">التوافق مع رؤية الخليج 2040</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    تتماشى ريال كوين مع رؤية الخليج 2040 من خلال تعزيز الابتكار المالي الرقمي، ودعم المبادرات الاستثمارية العالمية، وبناء بنية مالية مستدامة ومتوافقة مع الشريعة الإسلامية للمستقبل.
+                </p>
+            </div>
+
+        
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-primary-900" dir="rtl">
+  <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Logo + Description + Social -->
+      <div class="md:col-span-2">
+        <div class="flex items-center justify-start">
+          <i data-feather="coin" class="text-primary-300 h-8 w-8"></i>
+          <span class="mr-2 text-xl font-bold text-white">ريال كوين</span>
+        </div>
+        <p class="mt-4 text-sm text-primary-100 leading-relaxed">
+          العملة الرقمية التي تجلب التراث الخليجي إلى عصر البلوكشين.
+        </p>
+
+        <!-- Social icons -->
+        <div class="mt-4 flex items-center space-x-reverse space-x-6">
+          <a href="https://x.com/RiyalCoin2025" class="text-primary-100 hover:text-white">
+            <i data-feather="twitter" class="w-6 h-6"></i>
+          </a>
+          <a href="https://instagram.com/riyalcoin2025/" class="text-primary-100 hover:text-white">
+            <i data-feather="instagram" class="w-6 h-6"></i>
+          </a>
+          <a href="https://www.tiktok.com/@riyalcoin2026" class="text-primary-100 hover:text-white">
+            <i class="fa-brands fa-tiktok text-2xl"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h3 class="text-sm font-semibold text-primary-100 tracking-wider uppercase">الشركة</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="6.html" class="text-base text-primary-100 hover:text-white">من نحن</a></li>
+          <li><a href="10.html" class="text-base text-primary-100 hover:text-white">الفريق</a></li>
+          <li><a href="12.html" class="text-base text-primary-100 hover:text-white">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h3 class="text-sm font-semibold text-primary-100 tracking-wider uppercase">القانوني</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="14.html" class="text-base text-primary-100 hover:text-white">الخصوصية</a></li>
+          <li><a href="16.html" class="text-base text-primary-100 hover:text-white">الشروط</a></li>
+          <li><a href="18.html" class="text-base text-primary-100 hover:text-white">الامتثال</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+   <div class="mt-12 border-t border-primary-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-base text-primary-100">
+                    &copy; 2025 ريال كوين. جميع الحقوق محفوظة.
+                </p>
+          	      <div>
+			<a href="4.html" class="text-primary-100 hover:text-white">العربية</a>
+    			<a href="3.html" class="text-primary-100 hover:text-white mr-4">English</a>
+			</div>
+
+            </div>
+        </div>
+</footer>
+
+<!-- Feather + Font Awesome -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+<script>feather.replace();</script>
+
+
+
+     <script>
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xd4a373,
+            shininess: 35.00,
+            waveHeight: 15.00,
+            waveSpeed: 0.85,
+            zoom: 0.8
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.createElement('div');
+            mobileMenu.className = 'hidden md:hidden fixed inset-0 bg-white z-20';
+            mobileMenu.innerHTML = `
+                <div class="flex justify-start p-4">
+                    <button class="mobile-menu-close p-2">
+                        <i data-feather="x" class="text-primary-900"></i>
+                    </button>
+                </div>
+                <div class="px-4 pt-2 pb-8 space-y-4">
+                    <a href="2.html" class="block px-3 py-2 text-primary-900 font-medium">الرئيسية</a>
+                    <a href="6.html" class="block px-3 py-2 text-primary-900 font-medium">عن المشروع</a>
+                    <a href="4.html" class="block px-3 py-2 text-primary-900 font-medium border-r-4 border-primary-500 pr-2">الورقة البيضاء</a>
+                    <a href="8.html" class="block px-3 py-2 text-primary-900 font-medium">خارطة الطريق</a>
+                   
+                </div>
+            `;
+            document.body.appendChild(mobileMenu);
+
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.remove('hidden');
+                feather.replace();
+            });
+
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('.mobile-menu-close') || 
+                    (!e.target.closest('.mobile-menu-button') && !mobileMenu.contains(e.target) && !mobileMenu.classList.contains('hidden'))) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

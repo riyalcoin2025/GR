@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خارطة الطريق | ريال كوين - التقاليد الخليجية تلتقي بالبلوكشين</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            100: '#f5e8d1',
+                            500: '#d4a373',
+                            900: '#99582a',
+                        },
+                        secondary: {
+                            100: '#e9edc9',
+                            500: '#ccd5ae',
+                            900: '#6b705c',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .islamic-pattern {
+            background-image: url('https://static.photos/textures/1200x630/5');
+            background-size: 300px;
+            opacity: 0.1;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(212,163,115,0.8) 0%, rgba(204,213,174,0.6) 100%);
+        }
+        .timeline-item:not(:last-child):after {
+            content: '';
+            position: absolute;
+            right: 7px;
+            top: 24px;
+            height: calc(100% - 24px);
+            width: 2px;
+            background: #d4a373;
+        }
+    </style>
+</head>
+<body class="bg-primary-100 text-secondary-900">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md fixed w-full z-10 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class=" flex items-center">
+                        <i data-feather="coin" class="text-primary-500 h-8 w-8"></i>
+                    <img src="riyalcoin.png" alt="AI company 2" class="h-16 mx-1">
+                        <span class="mr-2 text-xl font-bold text-primary-900">ريال كوين</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8 space-x-reverse">
+                    <a href="2.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">الرئيسية</a>
+                    <a href="6.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">عن المشروع</a>
+                    <a href="4.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium">الورقة البيضاء</a>
+                    <a href="8.html" class="text-primary-900 hover:text-primary-500 px-3 py-2 font-medium border-b-2 border-primary-500">خارطة الطريق</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button p-2">
+                        <i data-feather="menu" class="text-primary-900"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="vanta-bg" class="hero-gradient min-h-screen pt-32 pb-20 relative overflow-hidden">
+        <div class="absolute inset-0 islamic-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-right">
+                    <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                        <span class="block">خارطة طريق</span>
+                        <span class="block text-primary-900">رحلتنا نحو المستقبل</span>
+                    </h1>
+                    <p class="mt-3 text-lg text-white sm:mt-5 sm:text-xl sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                        اكتشف الخطوات المستقبلية لريال كوين خلال السنوات القادمة، وكيف سنقود الابتكار المالي في العالم.
+                    </p>
+                    <div class="mt-8">
+                        <a href="#roadmap" class="inline-flex items-center text-white hover:text-primary-200">
+                            <i data-feather="arrow-down" class="ml-2"></i>
+                            استكشف الخط الزمني
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-12 relative lg:col-span-6 lg:mt-0">
+                    <div class="relative mx-auto w-full rounded-lg shadow-2xl overflow-hidden">
+                        <img class="w-full" src="https://static.photos/office/1024x576/7" alt="فريق خليجي يعمل على تقنية البلوكشين">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-500/30 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 16-Year Roadmap Section -->
+    <section id="roadmap" class="py-20 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-16">
+                <h2 class="text-base text-primary-500 font-semibold tracking-wide uppercase">خارطة الطريق</h2>
+                <p class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl">
+                    رحلتنا خلال السنوات القادمة
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Year 1 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="target" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2025 — التوسع المحلي</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            توسيع قاعدة المستخدمين محلياً، وتعزيز التفاعل المجتمعي، والتكامل مع الشركات الخليجية الكبرى.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Year 2 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="smartphone" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2026 — إطلاق تطبيق الجوال</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إطلاق تطبيق الجوال لتسهيل الوصول، والتكامل مع المزيد من المنصات، وبدء الشراكات مع مراكز التقنية الإقليمية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Year 3 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="globe" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2027 — التوسع الدولي</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            التوسع دوليًا، وإقامة شراكات لريال كوين في دول الخليج والشرق الأوسط، وجذب المتاجر العالمية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Year 4 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="layers" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                           <h3 class="text-xl font-bold text-primary-900">2028 — ميزات التمويل اللامركزي وNFT</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إطلاق مزايا التمويل اللامركزي (DeFi) المتقدمة، والتعاون في مشاريع NFT، وإطلاق برامج التعليم المالي.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Year 5 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="award" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2029 — تحقيق الرؤية</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            ريال كوين تصبح عملة رقمية رائدة في منطقة الشرق الأوسط وشمال إفريقيا، متوافقة تمامًا مع معايير الشريعة ومتكاملة ضمن المدن الذكية.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Year 6 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="credit-card" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2030 — الدمج الكامل مع البنوك</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            الدمج الكامل مع الأنظمة المصرفية الخليجية، وإطلاق خدمة المحافظ الذكية للمدفوعات الفورية عبر جميع المنصات.
+                        </p>
+                    </div>
+                </div>
+
+
+
+    <!-- Year 7 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="briefcase" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2031 — شراكات حكومية</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            توسيع الشراكات الحكومية لتعزيز استخدام ريال كوين في المشاريع الوطنية والبلدية، وتطوير حلول دفع تعتمد على الذكاء الاصطناعي.
+                        </p>
+                    </div>
+                </div>
+
+
+
+    <!-- Year 8 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="gift" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2032 — برامج المكافآت والولاء</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إطلاق نظام مكافآت للمستخدمين يعتمد على النشاط الاقتصادي داخل المنصة، وتوسيع برامج الولاء الرقمية للعلامات التجارية المحلية.
+                        </p>
+                    </div>
+                </div>
+
+
+
+    <!-- Year 9 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="monitor" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2033 — المعاملات عبر الميتافيرس</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            دعم المعاملات عبر الواقع الافتراضي (Metaverse) وتمكين الشراء الرقمي عبر بيئات ثلاثية الأبعاد متكاملة.
+                        </p>
+                    </div>
+                </div>
+
+
+    <!-- Year 10 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="cpu" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2034 — دمج المدفوعات مع إنترنت الأشياء</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إطلاق نظام مدفوعات مدمج في السيارات الذكية والمنازل المتصلة بالإنترنت، وربط ريال كوين بإنترنت الأشياء (IoT).
+                        </p>
+                    </div>
+                </div>
+
+
+    <!-- Year 11 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="trending-up" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2035 — أدوات استثمارية بالذكاء الاصطناعي</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إدخال أنظمة الذكاء الاصطناعي لتحليل حركة السوق والتنبؤ بالاتجاهات المالية، وتوفير أدوات استثمارية ذكية للمستخدمين.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Year 12 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="book-open" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                            <h3 class="text-xl font-bold text-primary-900">2036 — منصة تعليمية بالبلوك تشين</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            إطلاق منصة مالية تعليمية تعتمد على البلوك تشين، لتمكين الشباب من تعلم وإدارة أصولهم الرقمية بطرق آمنة وشفافة.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Year 13 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="share-2" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                           <h3 class="text-xl font-bold text-primary-900">2037 — التوسع في إفريقيا وآسيا الوسطى</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            التوسع في إفريقيا وآسيا الوسطى، وربط الأنظمة المالية الناشئة بشبكة ريال كوين لتسهيل التحويلات العابرة للحدود.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Year 14 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="dollar-sign" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                           <h3 class="text-xl font-bold text-primary-900">2038 — نظام مالي متكامل</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            التحول إلى منظومة مالية متكاملة تضم القروض الرقمية، والتمويل الجماعي، وإدارة الأصول اللامركزية للمؤسسات.
+                        </p>
+                    </div>
+                </div>
+
+
+    <!-- Year 15 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="cpu" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                           <h3 class="text-xl font-bold text-primary-900">2039 — بلوك تشين مستقل عالي الكفاءة</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            تطوير شبكة بلوك تشين مستقلة لريال كوين عالية الكفاءة، تقلل من استهلاك الطاقة وتعزز الأمان والسرعة.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Year 16 -->
+                <div class="relative timeline-item pr-8">
+                    <div class="absolute right-0 top-0 flex items-center justify-center w-4 h-4 rounded-full bg-primary-500 ring-8 ring-primary-100">
+                        <i data-feather="link" class="w-2.5 h-2.5 text-white"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-between">
+                           <h3 class="text-xl font-bold text-primary-900">2040 — التكامل الكامل مع العملات الرقمية العالمية</h3>
+                            <time class="text-sm text-primary-500">الربع 1 - الربع 4</time>
+                        </div>
+                        <p class="mt-2 text-gray-700">
+                            تحقيق التكامل الكامل مع العملات الرقمية العالمية، وجعل ريال كوين رمزاً اقتصادياً يمثل التوازن بين التراث الخليجي والابتكار التقني العالمي.
+                        </p>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+
+
+
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary-500 text-white text-center">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold sm:text-4xl">
+                هل أنت مستعد للانضمام إلى مستقبل البلوكشين الخليجي؟
+            </h2>
+            <p class="mt-4 text-lg sm:text-xl">
+                اشترِ ريال كوين اليوم وكن جزءًا من رحلتنا خلال السنوات الخمس القادمة!
+            </p>
+          
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-primary-900" dir="rtl">
+  <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Logo + Description + Social -->
+      <div class="md:col-span-2">
+        <div class="flex items-center justify-start">
+          <i data-feather="coin" class="text-primary-300 h-8 w-8"></i>
+          <span class="mr-2 text-xl font-bold text-white">ريال كوين</span>
+        </div>
+        <p class="mt-4 text-sm text-primary-100 leading-relaxed">
+          العملة الرقمية التي تجلب التراث الخليجي إلى عصر البلوكشين.
+        </p>
+
+        <!-- Social icons -->
+        <div class="mt-4 flex items-center space-x-reverse space-x-6">
+          <a href="https://x.com/RiyalCoin2025" class="text-primary-100 hover:text-white">
+            <i data-feather="twitter" class="w-6 h-6"></i>
+          </a>
+          <a href="https://instagram.com/riyalcoin2025/" class="text-primary-100 hover:text-white">
+            <i data-feather="instagram" class="w-6 h-6"></i>
+          </a>
+          <a href="https://www.tiktok.com/@riyalcoin2026" class="text-primary-100 hover:text-white">
+            <i class="fa-brands fa-tiktok text-2xl"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h3 class="text-sm font-semibold text-primary-100 tracking-wider uppercase">الشركة</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="6.html" class="text-base text-primary-100 hover:text-white">من نحن</a></li>
+          <li><a href="10.html" class="text-base text-primary-100 hover:text-white">الفريق</a></li>
+          <li><a href="12.html" class="text-base text-primary-100 hover:text-white">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h3 class="text-sm font-semibold text-primary-100 tracking-wider uppercase">القانوني</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="14.html" class="text-base text-primary-100 hover:text-white">الخصوصية</a></li>
+          <li><a href="16.html" class="text-base text-primary-100 hover:text-white">الشروط</a></li>
+          <li><a href="18.html" class="text-base text-primary-100 hover:text-white">الامتثال</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+     <div class="mt-12 border-t border-primary-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-base text-primary-100">
+                    &copy; 2025 ريال كوين. جميع الحقوق محفوظة.
+                </p>
+          	      <div>
+			<a href="8.html" class="text-primary-100 hover:text-white">العربية</a>
+    			<a href="7.html" class="text-primary-100 hover:text-white mr-4">English</a>
+			</div>
+
+            </div>
+        </div>
+</footer>
+
+<!-- Feather + Font Awesome -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+<script>feather.replace();</script>
+
+
+
+    <script>
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xd4a373,
+            shininess: 35.00,
+            waveHeight: 15.00,
+            waveSpeed: 0.85,
+            zoom: 0.8
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.createElement('div');
+            mobileMenu.className = 'hidden md:hidden fixed inset-0 bg-white z-20';
+            mobileMenu.innerHTML = `
+                <div class="flex justify-start p-4">
+                    <button class="mobile-menu-close p-2">
+                        <i data-feather="x" class="text-primary-900"></i>
+                    </button>
+                </div>
+                <div class="px-4 pt-2 pb-8 space-y-4">
+                    <a href="2.html" class="block px-3 py-2 text-primary-900 font-medium">الرئيسية</a>
+                    <a href="6.html" class="block px-3 py-2 text-primary-900 font-medium">عن المشروع</a>
+                    <a href="4.html" class="block px-3 py-2 text-primary-900 font-medium">الورقة البيضاء</a>
+                    <a href="8.html" class="block px-3 py-2 text-primary-900 font-medium border-r-4 border-primary-500 pr-2">خارطة الطريق</a>
+                   
+                </div>
+            `;
+            document.body.appendChild(mobileMenu);
+
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.remove('hidden');
+                feather.replace();
+            });
+
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('.mobile-menu-close') || 
+                    (!e.target.closest('.mobile-menu-button') && !mobileMenu.contains(e.target) && !mobileMenu.classList.contains('hidden'))) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
